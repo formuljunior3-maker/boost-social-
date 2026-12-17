@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOOST SOCIAL - Croissance digitale</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f6ff;color:#17172b}
+header{background:#11152d;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:900;color:#8c83ff}
+nav a{color:white;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{padding:65px 7%;text-align:center;background:linear-gradient(135deg,#151832,#4939a9);color:white}
+.hero h1{font-size:38px;margin-bottom:15px}
+.hero p{color:#ddd;margin-bottom:25px;line-height:1.6}
+.btn{display:inline-block;background:#7766ff;color:white;border:0;padding:14px 22px;border-radius:9px;text-decoration:none;font-weight:bold;cursor:pointer}
+section{padding:45px 7%}
+h2{text-align:center;font-size:27px;margin-bottom:25px}
+.intro{text-align:center;color:#666;margin:-12px 0 25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:23px;border-radius:15px;box-shadow:0 5px 20px #17172b0c}
+.card .emoji{font-size:35px;margin-bottom:12px}
+.card h3{margin-bottom:9px}
+.card p{color:#666;font-size:14px;line-height:1.6;margin-bottom:15px}
+.card button{width:100%}
+.order{background:#fff;border-radius:15px;padding:25px;max-width:550px;margin:auto;box-shadow:0 5px 20px #17172b0c}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #ddd;border-radius:8px;font-size:15px}
+label{font-weight:bold;font-size:14px}
+.order button{width:100%}
+#message{margin-top:15px;color:#3c318d;line-height:1.6}
+footer{background:#11152d;color:white;text-align:center;padding:28px;line-height:1.8}
+@media(max-width:600px){header{flex-direction:column;gap:13px}nav a{margin:0 7px}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BOOST SOCIAL</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#commande">Commander</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Développe ta présence en ligne 🚀</h1>
+  <p>Découvre nos services de promotion pour tes réseaux sociaux et donne plus de visibilité à tes contenus.</p>
+  <a href="#services" class="btn">Découvrir les services</a>
+</div>
+
+<section id="services">
+  <h2>Nos services</h2>
+  <p class="intro">Choisis le réseau social que tu souhaites développer.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="emoji">🎵</div>
+      <h3>TikTok</h3>
+      <p>Vues, likes et abonnés pour développer ton compte.</p>
+      <button class="btn" onclick="choisir('TikTok')">Commander</button>
+    </div>
+    <div class="card">
+      <div class="emoji">📸</div>
+      <h3>Instagram</h3>
+      <p>Likes, vues et abonnés pour tes publications.</p>
+      <button class="btn" onclick="choisir('Instagram')">Commander</button>
+    </div>
+    <div class="card">
+      <div class="emoji">📘</div>
+      <h3>Facebook</h3>
+      <p>Développe ta page et augmente la visibilité de tes publications.</p>
+      <button class="btn" onclick="choisir('Facebook')">Commander</button>
+    </div>
+    <div class="card">
+      <div class="emoji">▶️</div>
+      <h3>YouTube</h3>
+      <p>Services de promotion pour tes vidéos et ta chaîne.</p>
+      <button class="btn" onclick="choisir('YouTube')">Commander</button>
+    </div>
+    <div class="card">
+      <div class="emoji">👻</div>
+      <h3>Snapchat</h3>
+      <p>Développe ta visibilité et ton audience.</p>
+      <button class="btn" onclick="choisir('Snapchat')">Commander</button>
+    </div>
+  </div>
+</section>
+
+<section id="commande">
+  <h2>Passer une commande</h2>
+  <p class="intro">Remplis les informations de ta demande.</p>
+  <div class="order">
+    <form id="orderForm">
+      <label>Ton nom</label>
+      <input id="nom" required placeholder="Entre ton nom">
+
+      <label>Réseau social</label>
+      <select id="reseau" required>
+        <option value="">Choisir un réseau</option>
+        <option>TikTok</option>
+        <option>Instagram</option>
+        <option>Facebook</option>
+        <option>YouTube</option>
+        <option>Snapchat</option>
+      </select>
+
+      <label>Service souhaité</label>
+      <select id="service" required>
+        <option value="">Choisir un service</option>
+        <option>Vues</option>
+        <option>Likes</option>
+        <option>Abonnés</option>
+        <option>Autre</option>
+      </select>
+
+      <label>Lien de ton compte ou publication</label>
+      <input id="lien" type="url" required placeholder="https://...">
+
+      <label>Quantité souhaitée</label>
+      <input id="quantite" type="number" min="1" required placeholder="Exemple : 1000">
+
+      <button class="btn" type="submit">Préparer ma commande</button>
+    </form>
+    <div id="message"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Paiement</h2>
+  <div class="card">
+    <p>💳 Paiement Mobile Money disponible.</p>
+    <p>Orange Money et MTN MoMo.</p>
+    <p>Les coordonnées de paiement et les instructions seront communiquées lors de la validation de ta commande.</p>
+  </div>
+</section>
+
+<footer>
+  <h3>BOOST SOCIAL</h3>
+  <p>Ta visibilité, notre priorité.</p>
+  <p>© 2026 BOOST SOCIAL - Tous droits réservés.</p>
+</footer>
+
+<script>
+function choisir(reseau){
+  document.getElementById('reseau').value=reseau;
+  document.getElementById('commande').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const nom=document.getElementById('nom').value;
+  const reseau=document.getElementById('reseau').value;
+  const service=document.getElementById('service').value;
+  const lien=document.getElementById('lien').value;
+  const quantite=document.getElementById('quantite').value;
+  document.getElementById('message').innerHTML=
+    'Demande préparée pour '+nom+'.<br>'+
+    'Réseau : '+reseau+'<br>'+
+    'Service : '+service+'<br>'+
+    'Quantité : '+quantite+'<br>'+
+    'Attention : cette version est une maquette. La commande ne sera pas encore enregistrée.';
+});
+</script>
+
+</body>
+</html>
